@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>番茄时钟 - Pomodoro Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍅 番茄时钟</h1>
+        </header>
+
+        <main>
+            <!-- 模式选择 -->
+            <div class="mode-selector">
+                <button class="mode-btn active" data-mode="work">工作</button>
+                <button class="mode-btn" data-mode="break">休息</button>
+            </div>
+
+            <!-- 计时器显示 -->
+            <div class="timer-display">
+                <div class="timer" id="timer">25:00</div>
+                <div class="mode-label" id="mode-label">工作时间</div>
+            </div>
+
+            <!-- 控制按钮 -->
+            <div class="controls">
+                <button class="control-btn" id="start-btn">
+                    <span class="icon">▶</span>
+                    <span class="text">开始</span>
+                </button>
+                <button class="control-btn" id="pause-btn">
+                    <span class="icon">⏸</span>
+                    <span class="text">暂停</span>
+                </button>
+                <button class="control-btn" id="reset-btn">
+                    <span class="icon">↺</span>
+                    <span class="text">重置</span>
+                </button>
+            </div>
+
+            <!-- 番茄钟计数器 -->
+            <div class="pomodoro-counter">
+                <div class="counter-label">今日完成</div>
+                <div class="counter-value" id="counter">0</div>
+                <div class="counter-unit">个番茄钟</div>
+            </div>
+
+            <!-- 番茄钟可视化 -->
+            <div class="pomodoro-visual">
+                <div class="tomato-grid" id="tomato-grid">
+                    <!-- 动态生成番茄图标 -->
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>保持专注，提高效率！</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
